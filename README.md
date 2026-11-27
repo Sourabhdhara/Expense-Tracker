@@ -1,9 +1,6 @@
 # Apex Spend — Smart Financial Ledger (Expense Tracker)
 
-![HTML5](https://img.shields.io/badge/HTML5-Semantic%20Markup-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Grid%20%26%20Flexbox-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B%20Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Offline Ready](https://img.shields.io/badge/Offline-100%25%20Client--Side-10B981?style=flat-square)
+> **Stack:** `HTML5` • `CSS3` • `Vanilla JavaScript (ES6+)` • `localStorage` • `100% Offline-Ready`
 
 **Apex Spend** is a responsive, zero-dependency, offline-first personal finance and expense tracking web application built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)**. Designed for fast everyday bookkeeping without external CDNs, frameworks, or backend servers, it delivers real-time balance & savings analytics, category-wise spending breakdowns, multi-criteria filtering, `localStorage` persistence, and one-click CSV exports directly in the browser.
 
